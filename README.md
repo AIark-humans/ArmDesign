@@ -1,25 +1,21 @@
-# ArmDesign
+# 3D-Printed Robotic Gripper
 
-Designs for robotic arm
-
-## Overview
-
-ArmDesign is a repository containing CAD designs and documentation for robotic arm systems.
+CAD models and fabrication documentation for a 3D-printed robotic gripper assembly.
 
 ## Contents
 
-- **CADFiles/** - CAD design files for the robotic arm components and assemblies
-- **images/** - Visual documentation, reference images, and design illustrations
+- **CADFiles/GrabberAssembled.stl** — STL model of the assembled gripper.
+- **CADFiles/GrabberPrinting.stl** — STL model prepared for printing.
+- **images/GrabberPrinting.png** — Image of the printing process.
+- **images/GrabberPrintedParts.jpeg** — Photo of the printed components.
+- **images/GrabberAssembled.png** — Photo of the assembled gripper.
 
-## Getting Started
+This repository focuses on the gripper assembly. It does not document a complete robotic arm, its electronics, or its control software.
 
-1. Browse the `CADFiles/` directory for design files
-2. Check the `images/` folder for visual guides and design references
+## Using the files
+
+Open the STL files in a slicer or CAD viewer to inspect the geometry. Use the images as a visual reference for the printed parts and assembly.
 
 ## License
 
-This project is currently unlicensed. See LICENSE file for more information.
-
----
-
-*For detailed design specifications and assembly instructions, refer to the individual files in the directories above.*
+This project is currently unlicensed.
