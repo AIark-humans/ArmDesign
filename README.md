@@ -12,10 +12,6 @@ CAD models and fabrication documentation for a 3D-printed robotic gripper assemb
 
 This repository focuses on the gripper assembly. It does not document a complete robotic arm, its electronics, or its control software.
 
-## Using the files
-
-Open the STL files in a slicer or CAD viewer to inspect the geometry. Use the images as a visual reference for the printed parts and assembly.
-
 ## License
 
 This project is currently unlicensed.
