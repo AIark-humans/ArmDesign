@@ -1,12 +1,16 @@
-# 3D-Printed Robotic Gripper
+# Robotic Gripper CAD and Printed Parts
 
-CAD models and fabrication documentation for a 3D-printed robotic gripper assembly.
+CAD models of a gear-linked robotic gripper and photographs of its printed components.
+
+![Gripper assembly CAD](images/GrabberAssembled.png)
+
+![Printed components](images/GrabberPrintedParts.jpeg)
 
 ## Contents
 
 - **CADFiles/GrabberAssembled.stl** — STL model of the assembled gripper.
 - **CADFiles/GrabberPrinting.stl** — STL model prepared for printing.
-- **images/GrabberPrinting.png** — Image of the printing process.
+- **images/GrabberPrinting.png** — CAD layout prepared for printing.
 - **images/GrabberPrintedParts.jpeg** — Photo of the printed components.
-- **images/GrabberAssembled.png** — Photo of the assembled gripper.
+- **images/GrabberAssembled.png** — CAD view of the assembled gripper.
 
