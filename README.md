@@ -2,15 +2,24 @@
 
 CAD models of a gear-linked robotic gripper and photographs of its printed components.
 
-![Gripper assembly CAD](images/GrabberAssembled.png)
+## CAD assembly and printed parts
 
-![Printed components](images/GrabberPrintedParts.jpeg)
+<p align="center">
+  <a href="images/GrabberAssembled.png"><img src="images/GrabberAssembled.png" alt="Assembled robotic gripper CAD showing the gears, linkage, and jaws" width="560"></a>
+  <br>
+  <em>CAD view of the assembled gripper.</em>
+</p>
+
+<p align="center">
+  <a href="images/GrabberPrintedParts.jpeg"><img src="images/GrabberPrintedParts.jpeg" alt="Photograph of the gripper's printed components" width="560"></a>
+  <br>
+  <em>Printed gripper components.</em>
+</p>
 
 ## Contents
 
-- **CADFiles/GrabberAssembled.stl** — STL model of the assembled gripper.
-- **CADFiles/GrabberPrinting.stl** — STL model prepared for printing.
-- **images/GrabberPrinting.png** — CAD layout prepared for printing.
-- **images/GrabberPrintedParts.jpeg** — Photo of the printed components.
-- **images/GrabberAssembled.png** — CAD view of the assembled gripper.
-
+| File | Purpose |
+| --- | --- |
+| [`GrabberAssembled.stl`](CADFiles/GrabberAssembled.stl) | STL model of the assembled gripper |
+| [`GrabberPrinting.stl`](CADFiles/GrabberPrinting.stl) | STL model prepared for printing |
+| [`GrabberPrinting.png`](images/GrabberPrinting.png) | CAD layout prepared for printing |
