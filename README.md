@@ -1,25 +1,22 @@
-# Robotic Gripper CAD and Printed Parts
+# Robotic Gripper
 
-CAD models of a gear-linked robotic gripper and photographs of its printed components.
+**TL;DR:** CAD models and 3D-printed components for a gear-linked gripper.
 
-## CAD assembly and printed parts
+## Problem
 
-<p align="center">
-  <a href="images/GrabberAssembled.png"><img src="images/GrabberAssembled.png" alt="Assembled robotic gripper CAD showing the gears, linkage, and jaws" width="560"></a>
-  <br>
-  <em>CAD view of the assembled gripper.</em>
-</p>
+Design a gripper with linked jaws that can be fabricated using a 3D printer.
 
-<p align="center">
-  <a href="images/GrabberPrintedParts.jpeg"><img src="images/GrabberPrintedParts.jpeg" alt="Photograph of the gripper's printed components" width="560"></a>
-  <br>
-  <em>Printed gripper components.</em>
-</p>
+## What I did
 
-## Contents
+I modeled the gears, linkage and jaws and arranged the components for printing.
 
-| File | Purpose |
-| --- | --- |
-| [`GrabberAssembled.stl`](CADFiles/GrabberAssembled.stl) | STL model of the assembled gripper |
-| [`GrabberPrinting.stl`](CADFiles/GrabberPrinting.stl) | STL model prepared for printing |
-| [`GrabberPrinting.png`](images/GrabberPrinting.png) | CAD layout prepared for printing |
+![Gripper CAD assembly](https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberAssembled.png)
+![Print layout](https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberPrinting.png)
+
+## Results
+
+![Printed components](https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberPrintedParts.jpeg)
+
+The components were printed; this repository does not document a powered grasping test.
+
+[Assembly STL](https://github.com/AIark-humans/ArmDesign/blob/main/CADFiles/GrabberAssembled.stl) · [Print STL](https://github.com/AIark-humans/ArmDesign/blob/main/CADFiles/GrabberPrinting.stl)
