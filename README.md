@@ -10,12 +10,18 @@ Design a gripper with linked jaws that can be fabricated using a 3D printer.
 
 I modeled the gears, linkage and jaws and arranged the components for printing.
 
-![Gripper CAD assembly](https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberAssembled.png)
-![Print layout](https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberPrinting.png)
+<p align="center">
+  <img src="images/GrabberAssembled.png" alt="Gripper CAD assembly" width="640">
+</p>
+<p align="center">
+  <img src="images/GrabberPrinting.png" alt="Print layout" width="640">
+</p>
 
 ## Results
 
-![Printed components](https://github.com/AIark-humans/ArmDesign/blob/main/images/GrabberPrintedParts.jpeg)
+<p align="center">
+  <img src="images/GrabberPrintedParts.jpeg" alt="Printed components" width="640">
+</p>
 
 The components were printed; this repository does not document a powered grasping test.
 
