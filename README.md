@@ -1,14 +1,10 @@
 # Robotic Gripper
 
-**Summary:** Computer-aided design (CAD) models and 3D-printed components for a gear-linked gripper.
+I designed a gear-linked gripper with 3D-printable jaws. The computer-aided design (CAD) assembly shows how the parts fit together.
 
-## Problem
+## Design and print layout
 
-Design a gripper with linked jaws that can be fabricated using a 3D printer.
-
-## What I did
-
-I modeled the gears, linkage and jaws and arranged the components for printing.
+I modeled the gears, linkage, and jaws, then arranged the individual parts for printing. Both layouts are available as stereolithography (STL) files.
 
 <p align="center">
   <img src="images/GrabberAssembled.png" alt="Gripper CAD assembly" width="640">
@@ -17,12 +13,12 @@ I modeled the gears, linkage and jaws and arranged the components for printing.
   <img src="images/GrabberPrinting.png" alt="Print layout" width="640">
 </p>
 
-## Results
+## Printed components
 
 <p align="center">
   <img src="images/GrabberPrintedParts.jpeg" alt="Printed components" width="640">
 </p>
 
-The components were printed; this repository does not document a powered grasping test.
+The build record covers fabrication of the parts shown here. A powered grasp test remains undocumented.
 
-[Assembly stereolithography (STL) file](https://github.com/AIark-humans/ArmDesign/blob/main/CADFiles/GrabberAssembled.stl) · [Print STL](https://github.com/AIark-humans/ArmDesign/blob/main/CADFiles/GrabberPrinting.stl)
+[Assembly model (STL)](CADFiles/GrabberAssembled.stl) · [Print layout (STL)](CADFiles/GrabberPrinting.stl)
